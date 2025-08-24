@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="table_types">
+        <item>Yog‘och</item>
+        <item>Metall</item>
+        <item>Beton</item>
+    </string-array>
+</resources>
